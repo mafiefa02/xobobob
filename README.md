@@ -39,11 +39,11 @@ npm install -g pnpm
 
 1. Clone the repository:
    ```sh
-   git clone https://github.com/your-username/your-repository.git
+   git clone https://github.com/mafiefa02/xobobob.git
    ```
 2. Navigate to the project directory:
    ```sh
-   cd your-repository
+   cd xobobob
    ```
 3. Install the dependencies:
    ```sh
